@@ -1,0 +1,33 @@
+name: codex-quota-monitor
+
+services:
+  server:
+    build:
+      context: ./server
+    restart: unless-stopped
+    environment:
+      DATABASE_PATH: /data/quota.sqlite
+      SERVER_UPLOAD_TOKEN: ${SERVER_UPLOAD_TOKEN:?set SERVER_UPLOAD_TOKEN}
+      WATCH_READ_TOKEN: ${WATCH_READ_TOKEN:?set WATCH_READ_TOKEN}
+      PORT: 3000
+    volumes:
+      - ./data:/data
+    expose:
+      - "3000"
+
+  caddy:
+    image: caddy:2.8-alpine
+    restart: unless-stopped
+    depends_on:
+      - server
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+
+volumes:
+  caddy_data:
+  caddy_config:

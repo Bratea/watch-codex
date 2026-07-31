@@ -1,0 +1,370 @@
+{
+  "type": "div",
+  "bind": 1,
+  "class": "quota-card",
+  "events": {
+    "click": "openApp"
+  },
+  "style": {
+    "alignItems": "center",
+    "backgroundColor": "#070d14",
+    "borderRadius": "28px",
+    "height": "100%",
+    "justifyContent": "center",
+    "width": "100%"
+  },
+  "styleObjectId": 1901666630,
+  "children": [
+    {
+      "type": "div",
+      "class": "ring-stage",
+      "style": {
+        "height": "236px",
+        "position": "relative",
+        "width": "260px"
+      },
+      "children": [
+        {
+          "type": "div",
+          "class": "soft-disc",
+          "style": {
+            "backgroundColor": "#0f1c2a",
+            "borderRadius": "96px",
+            "height": "192px",
+            "left": "34px",
+            "opacity": 0.92,
+            "position": "absolute",
+            "top": "22px",
+            "width": "192px"
+          }
+        },
+        {
+          "type": "div",
+          "class": "ring-layer",
+          "style": {
+            "height": "236px",
+            "left": "0px",
+            "position": "absolute",
+            "top": "0px",
+            "width": "260px"
+          },
+          "children": [
+            {
+              "type": "div",
+              "$class": "f0",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "f1",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "f2",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "f3",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "f4",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "f5",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "f6",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "f7",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "f8",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "f9",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "f10",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "f11",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "f12",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "f13",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "f14",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "f15",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "f16",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "f17",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "f18",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "f19",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "f20",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "f21",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "f22",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "f23",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "w0",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "w1",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "w2",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "w3",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "w4",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "w5",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "w6",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "w7",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "w8",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "w9",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "w10",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "w11",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "w12",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "w13",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "w14",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "w15",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "w16",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "w17",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "w18",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "w19",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "w20",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "w21",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "w22",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "w23",
+              "bind": 1
+            }
+          ]
+        },
+        {
+          "type": "div",
+          "class": "center-copy",
+          "style": {
+            "alignItems": "center",
+            "flexDirection": "column",
+            "height": "150px",
+            "left": "40px",
+            "position": "absolute",
+            "top": "52px",
+            "width": "180px"
+          },
+          "children": [
+            {
+              "type": "text",
+              "attr": {
+                "value": "5小时"
+              },
+              "class": "label",
+              "style": {
+                "color": "#cfe0f4",
+                "fontSize": "23px",
+                "fontWeight": "700",
+                "textAlign": "center"
+              }
+            },
+            {
+              "type": "text",
+              "attr": {
+                "$value": "fivePercentText"
+              },
+              "bind": 1,
+              "class": "main",
+              "style": {
+                "color": "#ffffff",
+                "fontSize": "48px",
+                "fontWeight": "800",
+                "marginTop": "7px",
+                "textAlign": "center"
+              }
+            },
+            {
+              "type": "text",
+              "attr": {
+                "$value": "fiveRemainText"
+              },
+              "bind": 1,
+              "class": "five-line",
+              "style": {
+                "color": "#68b9ff",
+                "fontSize": "22px",
+                "fontWeight": "700",
+                "marginTop": "5px",
+                "textAlign": "center"
+              }
+            },
+            {
+              "type": "text",
+              "attr": {
+                "$value": "weekText"
+              },
+              "bind": 1,
+              "class": "week-line",
+              "style": {
+                "color": "#a987ff",
+                "fontSize": "20px",
+                "fontWeight": "700",
+                "marginTop": "5px",
+                "textAlign": "center"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

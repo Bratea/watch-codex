@@ -1,0 +1,8 @@
+node_modules/
+dist/
+data/
+.env
+server/.env
+agent/config.json
+agent/state.json
+*.log

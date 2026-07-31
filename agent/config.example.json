@@ -1,0 +1,16 @@
+{
+  "server_url": "http://localhost:3000",
+  "upload_token": "change-me-upload-token",
+  "interval_seconds": 60,
+  "codex": {
+    "enabled": true,
+    "prefer_remote": true,
+    "subscription_ends_at": null
+  },
+  "mock": {
+    "enabled": false,
+    "min_amount": 1,
+    "max_amount": 4,
+    "model": "codex"
+  }
+}

@@ -1,0 +1,576 @@
+{
+  "1130659884": {
+    ".screen": {
+      "position": "absolute",
+      "left": "0px",
+      "top": "0px",
+      "width": "466px",
+      "height": "466px",
+      "backgroundColor": "#080d13",
+      "borderRadius": "233px"
+    },
+    ".face": {
+      "position": "absolute",
+      "width": "466px",
+      "height": "466px",
+      "borderRadius": "233px",
+      "overflow": "hidden",
+      "display": "flex",
+      "alignItems": "center",
+      "justifyContent": "center"
+    },
+    ".ring-layer": {
+      "position": "absolute",
+      "left": "0px",
+      "top": "0px",
+      "width": "466px",
+      "height": "466px",
+      "zIndex": 1
+    },
+    ".ring-dot": {
+      "position": "absolute",
+      "width": "4px",
+      "height": "4px",
+      "borderRadius": "2px",
+      "backgroundColor": "rgba(95,120,145,0.2)"
+    },
+    ".ring-dot-active": {
+      "width": "5px",
+      "height": "5px",
+      "borderRadius": "3px"
+    },
+    ".ring-dot-blue": {
+      "backgroundColor": "#33a1ff",
+      "boxShadow": "0 0 5px rgba(51, 161, 255, 0.55)"
+    },
+    ".ring-dot-purple": {
+      "backgroundColor": "#9d70ff",
+      "boxShadow": "0 0 5px rgba(157, 112, 255, 0.55)"
+    },
+    ".ring-dot-cyan": {
+      "backgroundColor": "#27e0cc",
+      "boxShadow": "0 0 5px rgba(39, 224, 204, 0.55)"
+    },
+    ".ring-dot-green": {
+      "backgroundColor": "#63e072",
+      "boxShadow": "0 0 5px rgba(99, 224, 114, 0.55)"
+    },
+    ".ring-dot-0": {
+      "left": "231px",
+      "top": "26px"
+    },
+    ".ring-dot-1": {
+      "left": "244px",
+      "top": "26px"
+    },
+    ".ring-dot-2": {
+      "left": "257px",
+      "top": "27px"
+    },
+    ".ring-dot-3": {
+      "left": "270px",
+      "top": "29px"
+    },
+    ".ring-dot-4": {
+      "left": "284px",
+      "top": "32px"
+    },
+    ".ring-dot-5": {
+      "left": "296px",
+      "top": "36px"
+    },
+    ".ring-dot-6": {
+      "left": "309px",
+      "top": "41px"
+    },
+    ".ring-dot-7": {
+      "left": "321px",
+      "top": "47px"
+    },
+    ".ring-dot-8": {
+      "left": "333px",
+      "top": "53px"
+    },
+    ".ring-dot-9": {
+      "left": "344px",
+      "top": "60px"
+    },
+    ".ring-dot-10": {
+      "left": "355px",
+      "top": "68px"
+    },
+    ".ring-dot-11": {
+      "left": "366px",
+      "top": "76px"
+    },
+    ".ring-dot-12": {
+      "left": "375px",
+      "top": "86px"
+    },
+    ".ring-dot-13": {
+      "left": "385px",
+      "top": "95px"
+    },
+    ".ring-dot-14": {
+      "left": "393px",
+      "top": "106px"
+    },
+    ".ring-dot-15": {
+      "left": "401px",
+      "top": "117px"
+    },
+    ".ring-dot-16": {
+      "left": "408px",
+      "top": "128px"
+    },
+    ".ring-dot-17": {
+      "left": "414px",
+      "top": "140px"
+    },
+    ".ring-dot-18": {
+      "left": "420px",
+      "top": "152px"
+    },
+    ".ring-dot-19": {
+      "left": "425px",
+      "top": "165px"
+    },
+    ".ring-dot-20": {
+      "left": "429px",
+      "top": "177px"
+    },
+    ".ring-dot-21": {
+      "left": "432px",
+      "top": "191px"
+    },
+    ".ring-dot-22": {
+      "left": "434px",
+      "top": "204px"
+    },
+    ".ring-dot-23": {
+      "left": "435px",
+      "top": "217px"
+    },
+    ".ring-dot-24": {
+      "left": "436px",
+      "top": "231px"
+    },
+    ".ring-dot-25": {
+      "left": "435px",
+      "top": "244px"
+    },
+    ".ring-dot-26": {
+      "left": "434px",
+      "top": "257px"
+    },
+    ".ring-dot-27": {
+      "left": "432px",
+      "top": "270px"
+    },
+    ".ring-dot-28": {
+      "left": "429px",
+      "top": "284px"
+    },
+    ".ring-dot-29": {
+      "left": "425px",
+      "top": "296px"
+    },
+    ".ring-dot-30": {
+      "left": "420px",
+      "top": "309px"
+    },
+    ".ring-dot-31": {
+      "left": "414px",
+      "top": "321px"
+    },
+    ".ring-dot-32": {
+      "left": "408px",
+      "top": "333px"
+    },
+    ".ring-dot-33": {
+      "left": "401px",
+      "top": "344px"
+    },
+    ".ring-dot-34": {
+      "left": "393px",
+      "top": "355px"
+    },
+    ".ring-dot-35": {
+      "left": "385px",
+      "top": "366px"
+    },
+    ".ring-dot-36": {
+      "left": "375px",
+      "top": "375px"
+    },
+    ".ring-dot-37": {
+      "left": "366px",
+      "top": "385px"
+    },
+    ".ring-dot-38": {
+      "left": "355px",
+      "top": "393px"
+    },
+    ".ring-dot-39": {
+      "left": "344px",
+      "top": "401px"
+    },
+    ".ring-dot-40": {
+      "left": "333px",
+      "top": "408px"
+    },
+    ".ring-dot-41": {
+      "left": "321px",
+      "top": "414px"
+    },
+    ".ring-dot-42": {
+      "left": "309px",
+      "top": "420px"
+    },
+    ".ring-dot-43": {
+      "left": "296px",
+      "top": "425px"
+    },
+    ".ring-dot-44": {
+      "left": "284px",
+      "top": "429px"
+    },
+    ".ring-dot-45": {
+      "left": "270px",
+      "top": "432px"
+    },
+    ".ring-dot-46": {
+      "left": "257px",
+      "top": "434px"
+    },
+    ".ring-dot-47": {
+      "left": "244px",
+      "top": "435px"
+    },
+    ".ring-dot-48": {
+      "left": "231px",
+      "top": "436px"
+    },
+    ".ring-dot-49": {
+      "left": "217px",
+      "top": "435px"
+    },
+    ".ring-dot-50": {
+      "left": "204px",
+      "top": "434px"
+    },
+    ".ring-dot-51": {
+      "left": "191px",
+      "top": "432px"
+    },
+    ".ring-dot-52": {
+      "left": "177px",
+      "top": "429px"
+    },
+    ".ring-dot-53": {
+      "left": "165px",
+      "top": "425px"
+    },
+    ".ring-dot-54": {
+      "left": "152px",
+      "top": "420px"
+    },
+    ".ring-dot-55": {
+      "left": "140px",
+      "top": "414px"
+    },
+    ".ring-dot-56": {
+      "left": "128px",
+      "top": "408px"
+    },
+    ".ring-dot-57": {
+      "left": "117px",
+      "top": "401px"
+    },
+    ".ring-dot-58": {
+      "left": "106px",
+      "top": "393px"
+    },
+    ".ring-dot-59": {
+      "left": "95px",
+      "top": "385px"
+    },
+    ".ring-dot-60": {
+      "left": "86px",
+      "top": "375px"
+    },
+    ".ring-dot-61": {
+      "left": "76px",
+      "top": "366px"
+    },
+    ".ring-dot-62": {
+      "left": "68px",
+      "top": "355px"
+    },
+    ".ring-dot-63": {
+      "left": "60px",
+      "top": "344px"
+    },
+    ".ring-dot-64": {
+      "left": "53px",
+      "top": "333px"
+    },
+    ".ring-dot-65": {
+      "left": "47px",
+      "top": "321px"
+    },
+    ".ring-dot-66": {
+      "left": "41px",
+      "top": "309px"
+    },
+    ".ring-dot-67": {
+      "left": "36px",
+      "top": "296px"
+    },
+    ".ring-dot-68": {
+      "left": "32px",
+      "top": "284px"
+    },
+    ".ring-dot-69": {
+      "left": "29px",
+      "top": "270px"
+    },
+    ".ring-dot-70": {
+      "left": "27px",
+      "top": "257px"
+    },
+    ".ring-dot-71": {
+      "left": "26px",
+      "top": "244px"
+    },
+    ".ring-dot-72": {
+      "left": "26px",
+      "top": "231px"
+    },
+    ".ring-dot-73": {
+      "left": "26px",
+      "top": "217px"
+    },
+    ".ring-dot-74": {
+      "left": "27px",
+      "top": "204px"
+    },
+    ".ring-dot-75": {
+      "left": "29px",
+      "top": "191px"
+    },
+    ".ring-dot-76": {
+      "left": "32px",
+      "top": "177px"
+    },
+    ".ring-dot-77": {
+      "left": "36px",
+      "top": "165px"
+    },
+    ".ring-dot-78": {
+      "left": "41px",
+      "top": "152px"
+    },
+    ".ring-dot-79": {
+      "left": "47px",
+      "top": "140px"
+    },
+    ".ring-dot-80": {
+      "left": "53px",
+      "top": "128px"
+    },
+    ".ring-dot-81": {
+      "left": "60px",
+      "top": "117px"
+    },
+    ".ring-dot-82": {
+      "left": "68px",
+      "top": "106px"
+    },
+    ".ring-dot-83": {
+      "left": "76px",
+      "top": "95px"
+    },
+    ".ring-dot-84": {
+      "left": "86px",
+      "top": "86px"
+    },
+    ".ring-dot-85": {
+      "left": "95px",
+      "top": "76px"
+    },
+    ".ring-dot-86": {
+      "left": "106px",
+      "top": "68px"
+    },
+    ".ring-dot-87": {
+      "left": "117px",
+      "top": "60px"
+    },
+    ".ring-dot-88": {
+      "left": "128px",
+      "top": "53px"
+    },
+    ".ring-dot-89": {
+      "left": "140px",
+      "top": "47px"
+    },
+    ".ring-dot-90": {
+      "left": "152px",
+      "top": "41px"
+    },
+    ".ring-dot-91": {
+      "left": "165px",
+      "top": "36px"
+    },
+    ".ring-dot-92": {
+      "left": "177px",
+      "top": "32px"
+    },
+    ".ring-dot-93": {
+      "left": "191px",
+      "top": "29px"
+    },
+    ".ring-dot-94": {
+      "left": "204px",
+      "top": "27px"
+    },
+    ".ring-dot-95": {
+      "left": "217px",
+      "top": "26px"
+    },
+    ".content-box": {
+      "position": "relative",
+      "zIndex": 2,
+      "width": "100%",
+      "height": "100%",
+      "display": "flex",
+      "flexDirection": "column",
+      "alignItems": "center",
+      "justifyContent": "center",
+      "paddingTop": "10px",
+      "paddingBottom": "10px"
+    },
+    ".text-row": {
+      "width": "100%",
+      "display": "flex",
+      "justifyContent": "center"
+    },
+    ".chip-row": {
+      "marginBottom": "18px"
+    },
+    ".chip": {
+      "paddingTop": "5px",
+      "paddingRight": "22px",
+      "paddingBottom": "5px",
+      "paddingLeft": "22px",
+      "borderRadius": "24px",
+      "backgroundColor": "rgba(255,180,84,0.12)",
+      "color": "#ffbc66",
+      "fontSize": "18px",
+      "fontWeight": "500",
+      "textAlign": "center"
+    },
+    ".label-row": {
+      "marginBottom": "10px"
+    },
+    ".top-label": {
+      "color": "#c2d8eb",
+      "fontSize": "24px",
+      "fontWeight": "500",
+      "textAlign": "center"
+    },
+    ".middle-wrap": {
+      "marginTop": "34px",
+      "display": "flex",
+      "flexDirection": "column",
+      "alignItems": "center",
+      "width": "100%"
+    },
+    ".percent-row": {
+      "marginTop": "0px",
+      "marginBottom": "14px"
+    },
+    ".main-percent": {
+      "color": "#ffffff",
+      "fontSize": "94px",
+      "fontWeight": "800",
+      "lineHeight": "100px",
+      "textAlign": "center",
+      "letterSpacing": "-1px"
+    },
+    ".value-row": {
+      "marginBottom": "12px"
+    },
+    ".main-value": {
+      "color": "#33a1ff",
+      "fontSize": "30px",
+      "fontWeight": "700",
+      "textAlign": "center"
+    },
+    ".purple-text": {
+      "color": "#9d70ff"
+    },
+    ".cyan-text": {
+      "color": "#27e0cc"
+    },
+    ".green-text": {
+      "color": "#63e072"
+    },
+    ".subtitle-row": {
+      "marginBottom": "10px"
+    },
+    ".subtitle": {
+      "color": "#a8b8c8",
+      "fontSize": "20px",
+      "textAlign": "center"
+    },
+    ".reset-row": {
+      "marginBottom": "18px"
+    },
+    ".reset": {
+      "color": "#728394",
+      "fontSize": "17px",
+      "textAlign": "center"
+    },
+    ".dots": {
+      "display": "flex",
+      "width": "76px",
+      "justifyContent": "space-between",
+      "alignItems": "center",
+      "marginTop": "0px"
+    },
+    ".dot": {
+      "width": "6px",
+      "height": "6px",
+      "borderRadius": "3px",
+      "backgroundColor": "rgba(150,170,190,0.22)",
+      "transitionProperty": "all,all,all,all",
+      "transitionTimingFunction": "cubic-bezier(0.2,ease,ease,ease",
+      "transitionDuration": "0.25s,0s,0s,0s",
+      "transitionDelay": "0s,0s,0s,0s"
+    },
+    ".dot-active": {
+      "width": "10px",
+      "height": "10px",
+      "transform": "{\"translateY\":\"0px\"}",
+      "borderRadius": "5px"
+    },
+    ".dot-blue": {
+      "backgroundColor": "#33a1ff",
+      "boxShadow": "0 0 5px rgba(51, 161, 255, 0.65), 0 0 10px rgba(51, 161, 255, 0.28)"
+    },
+    ".dot-purple": {
+      "backgroundColor": "#9d70ff",
+      "boxShadow": "0 0 5px rgba(157, 112, 255, 0.65), 0 0 10px rgba(157, 112, 255, 0.28)"
+    },
+    ".dot-cyan": {
+      "backgroundColor": "#27e0cc",
+      "boxShadow": "0 0 5px rgba(39, 224, 204, 0.65), 0 0 10px rgba(39, 224, 204, 0.28)"
+    },
+    ".dot-green": {
+      "backgroundColor": "#63e072",
+      "boxShadow": "0 0 5px rgba(99, 224, 114, 0.65), 0 0 10px rgba(99, 224, 114, 0.28)"
+    }
+  }
+}

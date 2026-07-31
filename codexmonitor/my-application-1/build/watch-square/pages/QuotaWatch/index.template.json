@@ -1,0 +1,2467 @@
+{
+  "type": "div",
+  "bind": 1,
+  "class": "screen",
+  "events": {
+    "click": "nextPage"
+  },
+  "style": {
+    "backgroundColor": "#080d13",
+    "borderRadius": "233px",
+    "height": "466px",
+    "left": "0px",
+    "position": "absolute",
+    "top": "0px",
+    "width": "466px"
+  },
+  "styleObjectId": 1130659884,
+  "children": [
+    {
+      "type": "div",
+      "$shown": "function () { return this.page == 0; }",
+      "bind": 2,
+      "class": "face",
+      "shown": true,
+      "children": [
+        {
+          "type": "div",
+          "class": "ring-layer",
+          "children": [
+            {
+              "type": "div",
+              "$class": "r0",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r1",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r2",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r3",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r4",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r5",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r6",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r7",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r8",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r9",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r10",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r11",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r12",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r13",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r14",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r15",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r16",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r17",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r18",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r19",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r20",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r21",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r22",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r23",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r24",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r25",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r26",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r27",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r28",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r29",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r30",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r31",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r32",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r33",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r34",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r35",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r36",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r37",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r38",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r39",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r40",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r41",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r42",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r43",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r44",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r45",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r46",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r47",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r48",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r49",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r50",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r51",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r52",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r53",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r54",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r55",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r56",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r57",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r58",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r59",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r60",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r61",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r62",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r63",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r64",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r65",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r66",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r67",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r68",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r69",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r70",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r71",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r72",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r73",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r74",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r75",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r76",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r77",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r78",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r79",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r80",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r81",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r82",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r83",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r84",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r85",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r86",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r87",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r88",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r89",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r90",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r91",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r92",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r93",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r94",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r95",
+              "bind": 1
+            }
+          ]
+        },
+        {
+          "type": "div",
+          "class": "content-box",
+          "children": [
+            {
+              "type": "div",
+              "$shown": "alertText",
+              "bind": 2,
+              "class": "text-row chip-row",
+              "shown": "",
+              "children": [
+                {
+                  "type": "text",
+                  "attr": {
+                    "$value": "alertText"
+                  },
+                  "bind": 1,
+                  "class": "chip"
+                }
+              ]
+            },
+            {
+              "type": "div",
+              "class": "text-row label-row",
+              "children": [
+                {
+                  "type": "text",
+                  "attr": {
+                    "$value": "label"
+                  },
+                  "bind": 1,
+                  "class": "top-label"
+                }
+              ]
+            },
+            {
+              "type": "div",
+              "class": "middle-wrap",
+              "children": [
+                {
+                  "type": "div",
+                  "class": "text-row percent-row",
+                  "children": [
+                    {
+                      "type": "text",
+                      "attr": {
+                        "$value": "percentText"
+                      },
+                      "bind": 1,
+                      "class": "main-percent"
+                    }
+                  ]
+                },
+                {
+                  "type": "div",
+                  "class": "text-row value-row",
+                  "children": [
+                    {
+                      "type": "text",
+                      "attr": {
+                        "$value": "valueText"
+                      },
+                      "bind": 1,
+                      "class": "main-value"
+                    }
+                  ]
+                },
+                {
+                  "type": "div",
+                  "class": "text-row subtitle-row",
+                  "children": [
+                    {
+                      "type": "text",
+                      "attr": {
+                        "$value": "subtitle"
+                      },
+                      "bind": 1,
+                      "class": "subtitle"
+                    }
+                  ]
+                },
+                {
+                  "type": "div",
+                  "class": "text-row reset-row",
+                  "children": [
+                    {
+                      "type": "text",
+                      "attr": {
+                        "$value": "resetText"
+                      },
+                      "bind": 1,
+                      "class": "reset"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "div",
+              "class": "dots",
+              "children": [
+                {
+                  "type": "div",
+                  "class": "dot dot-active dot-blue"
+                },
+                {
+                  "type": "div",
+                  "class": "dot"
+                },
+                {
+                  "type": "div",
+                  "class": "dot"
+                },
+                {
+                  "type": "div",
+                  "class": "dot"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "div",
+      "$shown": "function () { return this.page == 1; }",
+      "bind": 2,
+      "class": "face",
+      "shown": false,
+      "children": [
+        {
+          "type": "div",
+          "class": "ring-layer",
+          "children": [
+            {
+              "type": "div",
+              "$class": "r0",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r1",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r2",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r3",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r4",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r5",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r6",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r7",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r8",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r9",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r10",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r11",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r12",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r13",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r14",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r15",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r16",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r17",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r18",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r19",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r20",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r21",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r22",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r23",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r24",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r25",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r26",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r27",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r28",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r29",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r30",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r31",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r32",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r33",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r34",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r35",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r36",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r37",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r38",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r39",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r40",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r41",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r42",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r43",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r44",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r45",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r46",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r47",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r48",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r49",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r50",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r51",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r52",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r53",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r54",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r55",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r56",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r57",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r58",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r59",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r60",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r61",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r62",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r63",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r64",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r65",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r66",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r67",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r68",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r69",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r70",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r71",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r72",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r73",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r74",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r75",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r76",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r77",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r78",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r79",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r80",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r81",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r82",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r83",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r84",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r85",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r86",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r87",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r88",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r89",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r90",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r91",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r92",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r93",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r94",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r95",
+              "bind": 1
+            }
+          ]
+        },
+        {
+          "type": "div",
+          "class": "content-box",
+          "children": [
+            {
+              "type": "div",
+              "$shown": "alertText",
+              "bind": 2,
+              "class": "text-row chip-row",
+              "shown": "",
+              "children": [
+                {
+                  "type": "text",
+                  "attr": {
+                    "$value": "alertText"
+                  },
+                  "bind": 1,
+                  "class": "chip"
+                }
+              ]
+            },
+            {
+              "type": "div",
+              "class": "text-row label-row",
+              "children": [
+                {
+                  "type": "text",
+                  "attr": {
+                    "$value": "label"
+                  },
+                  "bind": 1,
+                  "class": "top-label"
+                }
+              ]
+            },
+            {
+              "type": "div",
+              "class": "middle-wrap",
+              "children": [
+                {
+                  "type": "div",
+                  "class": "text-row percent-row",
+                  "children": [
+                    {
+                      "type": "text",
+                      "attr": {
+                        "$value": "percentText"
+                      },
+                      "bind": 1,
+                      "class": "main-percent"
+                    }
+                  ]
+                },
+                {
+                  "type": "div",
+                  "class": "text-row value-row",
+                  "children": [
+                    {
+                      "type": "text",
+                      "attr": {
+                        "$value": "valueText"
+                      },
+                      "bind": 1,
+                      "class": "main-value purple-text"
+                    }
+                  ]
+                },
+                {
+                  "type": "div",
+                  "class": "text-row subtitle-row",
+                  "children": [
+                    {
+                      "type": "text",
+                      "attr": {
+                        "$value": "subtitle"
+                      },
+                      "bind": 1,
+                      "class": "subtitle"
+                    }
+                  ]
+                },
+                {
+                  "type": "div",
+                  "class": "text-row reset-row",
+                  "children": [
+                    {
+                      "type": "text",
+                      "attr": {
+                        "$value": "resetText"
+                      },
+                      "bind": 1,
+                      "class": "reset"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "div",
+              "class": "dots",
+              "children": [
+                {
+                  "type": "div",
+                  "class": "dot"
+                },
+                {
+                  "type": "div",
+                  "class": "dot dot-active dot-purple"
+                },
+                {
+                  "type": "div",
+                  "class": "dot"
+                },
+                {
+                  "type": "div",
+                  "class": "dot"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "div",
+      "$shown": "function () { return this.page == 2; }",
+      "bind": 2,
+      "class": "face",
+      "shown": false,
+      "children": [
+        {
+          "type": "div",
+          "class": "ring-layer",
+          "children": [
+            {
+              "type": "div",
+              "$class": "r0",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r1",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r2",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r3",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r4",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r5",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r6",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r7",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r8",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r9",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r10",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r11",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r12",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r13",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r14",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r15",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r16",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r17",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r18",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r19",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r20",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r21",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r22",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r23",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r24",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r25",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r26",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r27",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r28",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r29",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r30",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r31",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r32",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r33",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r34",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r35",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r36",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r37",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r38",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r39",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r40",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r41",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r42",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r43",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r44",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r45",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r46",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r47",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r48",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r49",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r50",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r51",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r52",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r53",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r54",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r55",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r56",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r57",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r58",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r59",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r60",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r61",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r62",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r63",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r64",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r65",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r66",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r67",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r68",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r69",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r70",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r71",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r72",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r73",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r74",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r75",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r76",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r77",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r78",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r79",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r80",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r81",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r82",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r83",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r84",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r85",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r86",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r87",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r88",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r89",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r90",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r91",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r92",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r93",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r94",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r95",
+              "bind": 1
+            }
+          ]
+        },
+        {
+          "type": "div",
+          "class": "content-box",
+          "children": [
+            {
+              "type": "div",
+              "$shown": "alertText",
+              "bind": 2,
+              "class": "text-row chip-row",
+              "shown": "",
+              "children": [
+                {
+                  "type": "text",
+                  "attr": {
+                    "$value": "alertText"
+                  },
+                  "bind": 1,
+                  "class": "chip"
+                }
+              ]
+            },
+            {
+              "type": "div",
+              "class": "text-row label-row",
+              "children": [
+                {
+                  "type": "text",
+                  "attr": {
+                    "$value": "label"
+                  },
+                  "bind": 1,
+                  "class": "top-label"
+                }
+              ]
+            },
+            {
+              "type": "div",
+              "class": "middle-wrap",
+              "children": [
+                {
+                  "type": "div",
+                  "class": "text-row percent-row",
+                  "children": [
+                    {
+                      "type": "text",
+                      "attr": {
+                        "$value": "percentText"
+                      },
+                      "bind": 1,
+                      "class": "main-percent"
+                    }
+                  ]
+                },
+                {
+                  "type": "div",
+                  "class": "text-row value-row",
+                  "children": [
+                    {
+                      "type": "text",
+                      "attr": {
+                        "$value": "valueText"
+                      },
+                      "bind": 1,
+                      "class": "main-value cyan-text"
+                    }
+                  ]
+                },
+                {
+                  "type": "div",
+                  "class": "text-row subtitle-row",
+                  "children": [
+                    {
+                      "type": "text",
+                      "attr": {
+                        "$value": "subtitle"
+                      },
+                      "bind": 1,
+                      "class": "subtitle"
+                    }
+                  ]
+                },
+                {
+                  "type": "div",
+                  "class": "text-row reset-row",
+                  "children": [
+                    {
+                      "type": "text",
+                      "attr": {
+                        "$value": "resetText"
+                      },
+                      "bind": 1,
+                      "class": "reset"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "div",
+              "class": "dots",
+              "children": [
+                {
+                  "type": "div",
+                  "class": "dot"
+                },
+                {
+                  "type": "div",
+                  "class": "dot"
+                },
+                {
+                  "type": "div",
+                  "class": "dot dot-active dot-cyan"
+                },
+                {
+                  "type": "div",
+                  "class": "dot"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "div",
+      "$shown": "function () { return this.page == 3; }",
+      "bind": 2,
+      "class": "face",
+      "shown": false,
+      "children": [
+        {
+          "type": "div",
+          "class": "ring-layer",
+          "children": [
+            {
+              "type": "div",
+              "$class": "r0",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r1",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r2",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r3",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r4",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r5",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r6",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r7",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r8",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r9",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r10",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r11",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r12",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r13",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r14",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r15",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r16",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r17",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r18",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r19",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r20",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r21",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r22",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r23",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r24",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r25",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r26",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r27",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r28",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r29",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r30",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r31",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r32",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r33",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r34",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r35",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r36",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r37",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r38",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r39",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r40",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r41",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r42",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r43",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r44",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r45",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r46",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r47",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r48",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r49",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r50",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r51",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r52",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r53",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r54",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r55",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r56",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r57",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r58",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r59",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r60",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r61",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r62",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r63",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r64",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r65",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r66",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r67",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r68",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r69",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r70",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r71",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r72",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r73",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r74",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r75",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r76",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r77",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r78",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r79",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r80",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r81",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r82",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r83",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r84",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r85",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r86",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r87",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r88",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r89",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r90",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r91",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r92",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r93",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r94",
+              "bind": 1
+            },
+            {
+              "type": "div",
+              "$class": "r95",
+              "bind": 1
+            }
+          ]
+        },
+        {
+          "type": "div",
+          "class": "content-box",
+          "children": [
+            {
+              "type": "div",
+              "class": "text-row label-row",
+              "children": [
+                {
+                  "type": "text",
+                  "attr": {
+                    "$value": "label"
+                  },
+                  "bind": 1,
+                  "class": "top-label"
+                }
+              ]
+            },
+            {
+              "type": "div",
+              "class": "middle-wrap",
+              "children": [
+                {
+                  "type": "div",
+                  "class": "text-row percent-row",
+                  "children": [
+                    {
+                      "type": "text",
+                      "attr": {
+                        "$value": "percentText"
+                      },
+                      "bind": 1,
+                      "class": "main-percent"
+                    }
+                  ]
+                },
+                {
+                  "type": "div",
+                  "class": "text-row value-row",
+                  "children": [
+                    {
+                      "type": "text",
+                      "attr": {
+                        "$value": "valueText"
+                      },
+                      "bind": 1,
+                      "class": "main-value green-text"
+                    }
+                  ]
+                },
+                {
+                  "type": "div",
+                  "class": "text-row subtitle-row",
+                  "children": [
+                    {
+                      "type": "text",
+                      "attr": {
+                        "$value": "subtitle"
+                      },
+                      "bind": 1,
+                      "class": "subtitle"
+                    }
+                  ]
+                },
+                {
+                  "type": "div",
+                  "class": "text-row reset-row",
+                  "children": [
+                    {
+                      "type": "text",
+                      "attr": {
+                        "$value": "resetText"
+                      },
+                      "bind": 1,
+                      "class": "reset"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "div",
+              "class": "dots",
+              "children": [
+                {
+                  "type": "div",
+                  "class": "dot"
+                },
+                {
+                  "type": "div",
+                  "class": "dot"
+                },
+                {
+                  "type": "div",
+                  "class": "dot"
+                },
+                {
+                  "type": "div",
+                  "class": "dot dot-active dot-green"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

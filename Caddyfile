@@ -1,0 +1,11 @@
+{
+  email admin@example.com
+}
+
+# Replace quota.example.com with your domain. For local testing, use :8080
+# and change the caddy service port mapping to "8080:8080".
+quota.example.com {
+  encode zstd gzip
+
+  reverse_proxy server:3000
+}
